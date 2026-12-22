@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/c25-launch",
+  "stack": [
+    ".json(6)",
+    ".html(4)",
+    ".md(3)",
+    ".yml(3)"
+  ],
+  "what_it_does": "C25 Confirmed Script",
+  "file_count": 23,
+  "gh_pages_url": "https://faceprintpay.github.io/c25-launch/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-launch-agents/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-launch-presskit/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-launch-tunnel/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-launch/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-launch-presskit/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-launch-tunnel/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-launch/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-launch-agents/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-launch-presskit/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-launch-tunnel/README.md"
+  ],
+  "synced_at": "2026-12-21T21:19:53.253758"
+}
